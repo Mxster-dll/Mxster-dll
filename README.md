@@ -1,8 +1,8 @@
 <p>
   <a href="https://github.com/Mxster-dll?tab=overview#js-contribution-activity">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://gh-heat.anishroy.com/api/Mxster-dll/svg?darkMode=true&amp;transparent=true&amp;radius=2&amp;borderWidth=0&amp;fontSize=12&amp;cellSize=12&amp;cellGap=3&amp;attribution=false&amp;textColor=9198a1&amp;colors=1c2128%2C17345e%2C1f5095%2C2d78d4%2C6cb6ff" />
-      <img width="99%" alt="Mxster 近一年的 GitHub 贡献热度图" src="https://gh-heat.anishroy.com/api/Mxster-dll/svg?transparent=true&amp;radius=2&amp;borderWidth=0&amp;fontSize=12&amp;cellSize=12&amp;cellGap=3&amp;attribution=false&amp;textColor=59636e&amp;colors=eaeef2%2Cc8e1ff%2C79b8ff%2C2188ff%2C005cc5" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/heatmap-dark.svg" />
+      <img width="99%" alt="Mxster 近一年的 GitHub 贡献热度图：每日 0、1–2、3–5、6–11、12+ 次贡献" src="./assets/heatmap-light.svg" />
     </picture>
   </a>
 </p>
@@ -49,5 +49,5 @@
   </a>
 </p>
 
-<!-- Components: GitHub Heat (gh-heat.anishroy.com) · anuraghazra/github-readme-stats · DenverCoder1/github-readme-streak-stats -->
+<!-- Components: GitHub Heat data (gh-heat.anishroy.com) · anuraghazra/github-readme-stats · DenverCoder1/github-readme-streak-stats -->
 <!-- Optional community cards (activate after setup): see .github/PROFILE-CARDS.md -->

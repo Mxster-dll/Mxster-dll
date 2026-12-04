@@ -1,0 +1,27 @@
+name: Update contribution heatmap
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+
+permissions:
+  contents: write
+
+concurrency: profile-heatmap
+
+jobs:
+  heatmap:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - run: python3 scripts/update-heatmap.py
+      - name: Publish changed SVGs
+        run: |
+          git add -- assets/heatmap-dark.svg assets/heatmap-light.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update contribution heatmap'
+          git pull --rebase origin main
+          git push origin HEAD:main
