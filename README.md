@@ -1,6 +1,11 @@
-### Mxster
-
-[个人网站](https://mxster-dll.github.io/) · [公开仓库](https://github.com/Mxster-dll?tab=repositories)
+<p>
+  <a href="https://github.com/Mxster-dll?tab=overview#js-contribution-activity">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghchart.rshah.org/4493f8/Mxster-dll" />
+      <img width="99%" alt="Mxster 近一年的 GitHub 贡献热度图" src="https://ghchart.rshah.org/0969da/Mxster-dll" />
+    </picture>
+  </a>
+</p>
 
 <p>
   <picture>
@@ -20,4 +25,21 @@
   </picture>
 </p>
 
-<!-- Components: anuraghazra/github-readme-stats · DenverCoder1/github-readme-streak-stats -->
+### 项目
+
+<p>
+  <a href="https://github.com/Mxster-dll/smarter_jxufe">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.zcy.dev/api/pin?username=Mxster-dll&amp;repo=smarter_jxufe&amp;card_width=420&amp;description_lines_count=2&amp;bg_color=00000000&amp;border_color=3d444d&amp;title_color=4493f8&amp;text_color=9198a1&amp;icon_color=9198a1&amp;border_radius=6" />
+      <img width="49%" alt="smarter_jxufe · 智慧江财非官方校园客户端" src="https://github-readme-stats.zcy.dev/api/pin?username=Mxster-dll&amp;repo=smarter_jxufe&amp;card_width=420&amp;description_lines_count=2&amp;bg_color=00000000&amp;border_color=d1d9e0&amp;title_color=0969da&amp;text_color=59636e&amp;icon_color=59636e&amp;border_radius=6" />
+    </picture>
+  </a>
+  <a href="https://github.com/Mxster-dll/vshell-project">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.zcy.dev/api/pin?username=Mxster-dll&amp;repo=vshell-project&amp;card_width=420&amp;description_lines_count=2&amp;bg_color=00000000&amp;border_color=3d444d&amp;title_color=4493f8&amp;text_color=9198a1&amp;icon_color=9198a1&amp;border_radius=6" />
+      <img width="49%" alt="vshell-project · 支持数据源插件的桌面应用" src="https://github-readme-stats.zcy.dev/api/pin?username=Mxster-dll&amp;repo=vshell-project&amp;card_width=420&amp;description_lines_count=2&amp;bg_color=00000000&amp;border_color=d1d9e0&amp;title_color=0969da&amp;text_color=59636e&amp;icon_color=59636e&amp;border_radius=6" />
+    </picture>
+  </a>
+</p>
+
+<!-- Components: 2016rshah/githubchart-api · anuraghazra/github-readme-stats · DenverCoder1/github-readme-streak-stats -->
