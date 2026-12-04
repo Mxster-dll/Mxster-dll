@@ -42,5 +42,5 @@
   </a>
 </p>
 
-<!-- Components: GitHub Heat data (gh-heat.anishroy.com) · anuraghazra/github-readme-stats · DenverCoder1/github-readme-streak-stats -->
+<!-- Components: GitHub GraphQL contribution calendar · anuraghazra/github-readme-stats · DenverCoder1/github-readme-streak-stats -->
 <!-- Optional community cards (activate after setup): see .github/PROFILE-CARDS.md -->
